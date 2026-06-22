@@ -16,7 +16,7 @@
     <RootNamespace>gruvboxvs</RootNamespace>
     <AssemblyName>gruvboxvs</AssemblyName>
     <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
-    <GeneratePkgDefFile>true</GeneratePkgDefFile>
+    <GeneratePkgDefFile>false</GeneratePkgDefFile>
     <UseCodebase>true</UseCodebase>
     <IncludeAssemblyInVSIXContainer>true</IncludeAssemblyInVSIXContainer>
     <IncludeDebugSymbolsInVSIXContainer>false</IncludeDebugSymbolsInVSIXContainer>
@@ -60,36 +60,34 @@
   <ItemGroup>
     <PackageReference Include="Microsoft.VisualStudio.SDK" Version="17.0.31902.203" ExcludeAssets="runtime" />
     <PackageReference Include="Microsoft.VSSDK.BuildTools" Version="17.1.1018-preview2" />
+    <!-- Pinned: any other version of VsixColorCompiler causes build errors -->
+    <PackageReference Include="Microsoft.VisualStudio.VsixColorCompiler">
+      <Version>[17.0.31709.430]</Version>
+    </PackageReference>
   </ItemGroup>
   <ItemGroup>
     <None Include="testfiles\csharp.cs" />
   </ItemGroup>
   <ItemGroup>
+    <None Include="gruvbox-hard-dark.vstheme">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="gruvbox-hard-light.vstheme">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="gruvbox-med-dark.vstheme">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="gruvbox-med-light.vstheme">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="gruvbox-soft-dark.vstheme">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="gruvbox-soft-light.vstheme">
+      <SubType>Designer</SubType>
+    </None>
     <Content Include="dark-hard.png">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-      <IncludeInVSIX>true</IncludeInVSIX>
-    </Content>
-    <Content Include="gruvbox-hard-dark.pkgdef">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-      <IncludeInVSIX>true</IncludeInVSIX>
-    </Content>
-    <Content Include="gruvbox-hard-light.pkgdef">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-      <IncludeInVSIX>true</IncludeInVSIX>
-    </Content>
-    <Content Include="gruvbox-med-dark.pkgdef">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-      <IncludeInVSIX>true</IncludeInVSIX>
-    </Content>
-    <Content Include="gruvbox-med-light.pkgdef">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-      <IncludeInVSIX>true</IncludeInVSIX>
-    </Content>
-    <Content Include="gruvbox-soft-dark.pkgdef">
-      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
-      <IncludeInVSIX>true</IncludeInVSIX>
-    </Content>
-    <Content Include="gruvbox-soft-light.pkgdef">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
       <IncludeInVSIX>true</IncludeInVSIX>
     </Content>

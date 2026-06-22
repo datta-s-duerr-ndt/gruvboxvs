@@ -362,3 +362,6 @@ MigrationBackup/
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
 *.swp
+
+# Generated pkgdef files (compiled from .vstheme by VsixColorCompiler at build time)
+gruvboxvs/*.pkgdef

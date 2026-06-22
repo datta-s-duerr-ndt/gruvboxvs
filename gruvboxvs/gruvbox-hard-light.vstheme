@@ -1,0 +1,8544 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Themes>
+
+  <Theme Name="gruvbox-hard-light" GUID="{97e36e91-0869-4a86-ad03-ba987590194a}" BaseGUID="{de3dbbcd-f642-433c-8353-8f1df4370aba}">
+
+    <Category Name="Text Editor Language Service Items" GUID="{E0187991-B458-4F7E-8CA9-42C9A573B56C}">
+
+      <Color Name="Comment">
+
+        <Foreground Type="CT_RAW" Source="FF928374" />
+
+      </Color>
+
+      <Color Name="Number">
+
+        <Foreground Type="CT_RAW" Source="FF8F3F71" />
+
+      </Color>
+
+      <Color Name="String">
+
+        <Foreground Type="CT_RAW" Source="FF79740E" />
+
+      </Color>
+
+      <Color Name="Keyword">
+
+        <Foreground Type="CT_RAW" Source="FF9D0006" />
+
+      </Color>
+
+      <Color Name="Identifier">
+
+        <Foreground Type="CT_RAW" Source="FF427B58" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="Roslyn Text Editor MEF Items" GUID="{75A05685-00A8-4DED-BAE5-E7A50BFA929A}">
+
+      <Color Name="xml doc comment - delimiter">
+
+        <Foreground Type="CT_RAW" Source="FF928374" />
+
+      </Color>
+
+      <Color Name="xml doc comment - text">
+
+        <Foreground Type="CT_RAW" Source="FF928374" />
+
+      </Color>
+
+      <Color Name="xml doc comment - attribute name">
+
+        <Foreground Type="CT_RAW" Source="FFB57614" />
+
+      </Color>
+
+      <Color Name="xml doc comment - name">
+
+        <Foreground Type="CT_RAW" Source="FF427B58" />
+
+      </Color>
+
+      <Color Name="string - verbatim">
+
+        <Foreground Type="CT_RAW" Source="FF79740E" />
+
+      </Color>
+
+      <Color Name="xml doc comment - attribute value">
+
+        <Foreground Type="CT_RAW" Source="FF79740E" />
+
+      </Color>
+
+      <Color Name="keyword - control">
+
+        <Foreground Type="CT_RAW" Source="FF9D0006" />
+
+      </Color>
+
+      <Color Name="method name">
+
+        <Foreground Type="CT_RAW" Source="FFB57614" />
+
+      </Color>
+
+      <Color Name="class name">
+
+        <Foreground Type="CT_RAW" Source="FFB57614" />
+
+      </Color>
+
+      <Color Name="event name">
+
+        <Foreground Type="CT_RAW" Source="FFB57614" />
+
+      </Color>
+
+      <Color Name="namespace name">
+
+        <Foreground Type="CT_RAW" Source="FF79740E" />
+
+      </Color>
+
+      <Color Name="local name">
+
+        <Foreground Type="CT_RAW" Source="FF427B58" />
+
+      </Color>
+
+      <Color Name="field name">
+
+        <Foreground Type="CT_RAW" Source="FF427B58" />
+
+      </Color>
+
+      <Color Name="constant name">
+
+        <Foreground Type="CT_RAW" Source="FF427B58" />
+
+      </Color>
+
+      <Color Name="delegate name">
+
+        <Foreground Type="CT_RAW" Source="FFB57614" />
+
+      </Color>
+
+      <Color Name="enum name">
+
+        <Foreground Type="CT_RAW" Source="FFB57614" />
+
+      </Color>
+
+      <Color Name="interface name">
+
+        <Foreground Type="CT_RAW" Source="FFB57614" />
+
+      </Color>
+
+      <Color Name="struct name">
+
+        <Foreground Type="CT_RAW" Source="FFB57614" />
+
+      </Color>
+
+      <Color Name="type parameter name">
+
+        <Foreground Type="CT_RAW" Source="FFB57614" />
+
+      </Color>
+
+      <Color Name="enum member name">
+
+        <Foreground Type="CT_RAW" Source="FFB57614" />
+
+      </Color>
+
+      <Color Name="parameter name">
+
+        <Foreground Type="CT_RAW" Source="FFB57614" />
+
+      </Color>
+
+      <Color Name="label name">
+
+        <Foreground Type="CT_RAW" Source="FFB57614" />
+
+      </Color>
+
+      <Color Name="property name">
+
+        <Foreground Type="CT_RAW" Source="FF076678" />
+
+      </Color>
+
+      <Color Name="punctuation">
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="brace matching">
+
+        <Background Type="CT_RAW" Source="FFC5BBA5" />
+
+        <Foreground Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="HTML Comment">
+
+        <Foreground Type="CT_RAW" Source="FF928374" />
+
+      </Color>
+
+      <Color Name="Literal">
+
+        <Foreground Type="CT_RAW" Source="FF8F3F71" />
+
+      </Color>
+
+      <Color Name="Number">
+
+        <Foreground Type="CT_RAW" Source="FF8F3F71" />
+
+      </Color>
+
+      <Color Name="CSS Property Value">
+
+        <Foreground Type="CT_RAW" Source="FF8F3F71" />
+
+      </Color>
+
+      <Color Name="HTML Attribute Name">
+
+        <Foreground Type="CT_RAW" Source="FFB57614" />
+
+      </Color>
+
+      <Color Name="CSS Property Name">
+
+        <Foreground Type="CT_RAW" Source="FF79740E" />
+
+      </Color>
+
+      <Color Name="HTML Element Name">
+
+        <Foreground Type="CT_RAW" Source="FF427B58" />
+
+      </Color>
+
+      <Color Name="CSS Selector">
+
+        <Foreground Type="CT_RAW" Source="FF427B58" />
+
+      </Color>
+
+      <Color Name="preprocessor text">
+
+        <Foreground Type="CT_RAW" Source="FF79740E" />
+
+      </Color>
+
+      <Color Name="HTML Attribute Value">
+
+        <Foreground Type="CT_RAW" Source="FF79740E" />
+
+      </Color>
+
+      <Color Name="Operator">
+
+        <Foreground Type="CT_RAW" Source="FF427B58" />
+
+      </Color>
+
+      <Color Name="Preprocessor Keyword">
+
+        <Foreground Type="CT_RAW" Source="FF9D0006" />
+
+      </Color>
+
+      <Color Name="HTML Tag Delimiter">
+
+        <Foreground Type="CT_RAW" Source="FF076678" />
+
+      </Color>
+
+      <Color Name="HTML Operator">
+
+        <Foreground Type="CT_RAW" Source="FF7C6F64" />
+
+      </Color>
+
+      <Color Name="outlining.square">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="407C6F64" />
+
+      </Color>
+
+      <Color Name="CurrentLineActiveFormat">
+
+        <Background Type="CT_RAW" Source="FFE3CD9F" />
+
+        <Foreground Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="Selected Text">
+
+        <Background Type="CT_RAW" Source="FF9EBD92" />
+
+      </Color>
+
+      <Color Name="Line Number">
+
+        <Foreground Type="CT_RAW" Source="FFBDAE93" />
+
+      </Color>
+
+      <Color Name="outlining.verticalrule">
+
+        <Background Type="CT_RAW" Source="407C6F64" />
+
+        <Foreground Type="CT_RAW" Source="407C6F64" />
+
+      </Color>
+
+      <Color Name="outlining.collapsehintadornment">
+
+        <Background Type="CT_RAW" Source="FFEEEECE" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="MarkerFormatDefinition/HighlightedReference">
+
+        <Background Type="CT_RAW" Source="FFD0CDB6" />
+
+        <Foreground Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="MarkerFormatDefinition/HighlightedDefinition">
+
+        <Background Type="CT_RAW" Source="FFBED0C8" />
+
+        <Foreground Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="MarkerFormatDefinition/HighlightedWrittenReference">
+
+        <Background Type="CT_RAW" Source="FFBED0C8" />
+
+        <Foreground Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="OverviewMarginCaret">
+
+        <Foreground Type="CT_RAW" Source="FFADD6FF" />
+
+      </Color>
+
+      <Color Name="OverviewMarginScrollButtonsMouseDown">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="80689D6A" />
+
+      </Color>
+
+      <Color Name="OverviewMarginVisible">
+
+        <Background Type="CT_RAW" Source="FFEEE6C6" />
+
+        <Foreground Type="CT_RAW" Source="FFEEE6C6" />
+
+      </Color>
+
+      <Color Name="OverviewMarginScrollButtons">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FFEEE6C6" />
+
+      </Color>
+
+      <Color Name="OverviewMarginScrollButtonsMouseOver">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="80BDAE93" />
+
+      </Color>
+
+      <Color Name="OverviewMarginBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="RazorTagHelperElement">
+
+        <Foreground Type="CT_RAW" Source="FFB57614" />
+
+      </Color>
+
+      <Color Name="RazorComponentElement">
+
+        <Foreground Type="CT_RAW" Source="FFB57614" />
+
+      </Color>
+
+      <Color Name="RazorTagHelperAttribute">
+
+        <Foreground Type="CT_RAW" Source="FFB57614" />
+
+      </Color>
+
+      <Color Name="RazorComponentAttribute">
+
+        <Foreground Type="CT_RAW" Source="FFB57614" />
+
+      </Color>
+
+      <Color Name="ReSharper C++ Keyword">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FFAF3A03" />
+      </Color>
+      <Color Name="ReSharper C++ Builtin Type Keyword">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FFAF3A03" />
+      </Color>
+      <Color Name="ReSharper C++ Control Flow Keyword">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FFAF3A03" />
+      </Color>
+      <Color Name="ReSharper C++ Control Transfer Keyword">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FFAF3A03" />
+      </Color>
+      <Color Name="ReSharper C++ This Keyword">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FFAF3A03" />
+      </Color>
+      <Color Name="ReSharper C++ Class Identifier">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FFB57614" />
+      </Color>
+      <Color Name="ReSharper C++ Struct Identifier">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FFB57614" />
+      </Color>
+      <Color Name="ReSharper C++ Union Identifier">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FFB57614" />
+      </Color>
+      <Color Name="ReSharper C++ Enum Identifier">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FFB57614" />
+      </Color>
+      <Color Name="ReSharper C++ Concept Identifier">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FFB57614" />
+      </Color>
+      <Color Name="ReSharper C++ Typedef Identifier">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FFB57614" />
+      </Color>
+      <Color Name="ReSharper C++ Template Parameter Identifier">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FFB57614" />
+      </Color>
+      <Color Name="ReSharper C++ Deduction Guide Identifier">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FFB57614" />
+      </Color>
+      <Color Name="ReSharper C++ Module Identifier">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FF79740E" />
+      </Color>
+      <Color Name="ReSharper C++ Namespace Identifier">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FF79740E" />
+      </Color>
+      <Color Name="ReSharper C++ Enum Enumerator Identifier">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FFB57614" />
+      </Color>
+      <Color Name="ReSharper C++ Constant Identifier">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FF427B58" />
+      </Color>
+      <Color Name="ReSharper C++ Class Field Identifier">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FF427B58" />
+      </Color>
+      <Color Name="ReSharper C++ Struct Field Identifier">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FF427B58" />
+      </Color>
+      <Color Name="ReSharper C++ Union Member Identifier">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FF427B58" />
+      </Color>
+      <Color Name="ReSharper C++ Static Field Identifier">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FF427B58" />
+      </Color>
+      <Color Name="ReSharper C++ Global Variable Identifier">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FF427B58" />
+      </Color>
+      <Color Name="ReSharper C++ Local Variable Identifier">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FF427B58" />
+      </Color>
+      <Color Name="ReSharper C++ Parameter Variable Identifier">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FFB57614" />
+      </Color>
+      <Color Name="ReSharper C++ Dependent Name Identifier">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FF427B58" />
+      </Color>
+      <Color Name="ReSharper C++ Global Function Identifier">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FFB57614" />
+      </Color>
+      <Color Name="ReSharper C++ Global Function Usage Identifier">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FFB57614" />
+      </Color>
+      <Color Name="ReSharper C++ Member Function Identifier">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FFB57614" />
+      </Color>
+      <Color Name="ReSharper C++ Member Function Usage Identifier">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FFB57614" />
+      </Color>
+      <Color Name="ReSharper C++ Static Member Function Identifier">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FFB57614" />
+      </Color>
+      <Color Name="ReSharper C++ Static Member Function Usage Identifier">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FFB57614" />
+      </Color>
+      <Color Name="ReSharper C++ Overloaded Operator Identifier">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FF427B58" />
+      </Color>
+      <Color Name="ReSharper C++ Preprocessor Macro">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FF076678" />
+      </Color>
+      <Color Name="ReSharper C++ Preprocessor Macro Identifier">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FF076678" />
+      </Color>
+      <Color Name="ReSharper C++ Preprocessor Macro Parameter Identifier">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FFB57614" />
+      </Color>
+      <Color Name="ReSharper C++ Integer Literal">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FF8F3F71" />
+      </Color>
+      <Color Name="ReSharper C++ Float Literal">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FF8F3F71" />
+      </Color>
+      <Color Name="ReSharper C++ String Literal">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FF79740E" />
+      </Color>
+      <Color Name="ReSharper C++ Character Literal">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FF79740E" />
+      </Color>
+      <Color Name="ReSharper C++ Doxygen Comment">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FF928374" />
+      </Color>
+      <Color Name="ReSharper C++ Doxygen Command">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FF076678" />
+      </Color>
+      <Color Name="ReSharper C++ Doxygen Command Value">
+        <Background Type="CT_INVALID" Source="00000000" />
+        <Foreground Type="CT_RAW" Source="FF427B58" />
+      </Color>
+    </Category>
+
+    <Category Name="Text Editor Text Marker Items" GUID="{FF349800-EA43-46C1-8C98-878E78F46501}">
+
+      <Color Name="Collapsible Text (Collapsed)">
+
+        <Foreground Type="CT_RAW" Source="FF79740E" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="Cider" GUID="{92D153EE-57D7-431F-A739-0931CA3F7F70}">
+
+      <Color Name="AnimationRecordingOff">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="AnimationRecordingOn">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="BreadcrumbButtonInactive">
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="BreadcrumbButtonInactiveBorder">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="Command">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="CommandMouseOver">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="DialogExpanderGlyph">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="DialogExpanderSelectedItemActiveGlyph">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="HueSelectionGlyph">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="InputMouseOver">
+
+        <Background Type="CT_RAW" Source="053C3836" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="Menu">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="PropertyValueLocal">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="TimelineXamlForeground">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="Toggle">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="ToggleMouseOver">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="ToggleSelected">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="ToolWindow">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="ToolWindowGroup">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="ToolWindowGroupSecondary">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="ComboBoxMouseOver">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ComboBox">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ComboBoxDisabled">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ListItemMouseOver">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="ArtboardButton">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="BreadcrumbButton">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="CommandDisabled">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="CommandPressed">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="IconButton">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="IconButtonPressed">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="InteractiveIcon">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="SplitBarTab">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="TabBackground">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="IconButtonMouseOver">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="SplitBarTabSelected">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="BreadcrumbButtonOnHover">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ComboBoxButtonPressed">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="BreadcrumbButtonSelected">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="BreadcrumbButtonSelectedOnHover">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ComboBoxButtonMouseOver">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ComboBoxButtonMouseOverBorder">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="TabItemMouseOver">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+        <Foreground Type="CT_RAW" Source="FF7C6F64" />
+
+      </Color>
+
+      <Color Name="TabItemSelected">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ComboBoxButton">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ListBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ComboBoxDisabledBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ComboBoxPopUpBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ArtboardBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ArtboardBackgroundAlternate">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ArtboardBackgroundDefault">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ArtboardSecondaryBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ArtboardSecondaryBackgroundAlternate">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ArtboardSecondaryBackgroundDefault">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ArtboardDistance">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ArtboardDistanceSelected">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ArtboardElement">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ArtboardWindow">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="DimmedText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ListHeader">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ListItem">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ListItemDisabled">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ListItemSearchResult">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ListItemSecondary">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ListItemTier1">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ListItemTier2">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ListItemTier3">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ToolbarWatermark">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ToolWindowGroupDisabled">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="Input">
+
+        <Background Type="CT_RAW" Source="053C3836" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="InputDisabledBorder">
+
+        <Background Type="CT_RAW" Source="053C3836" />
+
+      </Color>
+
+      <Color Name="InputMouseOverBorder">
+
+        <Background Type="CT_RAW" Source="053C3836" />
+
+      </Color>
+
+      <Color Name="ArtboardTick">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ComboBoxBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="InputBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ListBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="InputDisabled">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ListItemSecondarySelected">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+        <Foreground Type="CT_RAW" Source="FFAF3A03" />
+
+      </Color>
+
+      <Color Name="ListItemSelected">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+        <Foreground Type="CT_RAW" Source="FFAF3A03" />
+
+      </Color>
+
+      <Color Name="ListItemSelectedBorder">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="ListItemSecondaryOnHover">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+        <Foreground Type="CT_RAW" Source="FFAF3A03" />
+
+      </Color>
+
+      <Color Name="ListItemMouseOverBorder">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="ArtboardWindowBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ToolWindowGroupBottomBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="BreadcrumbBar">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="CategoryTree">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ListItemTier2Border">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ListItemTier3Border">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="TabItem">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF7C6F64" />
+
+      </Color>
+
+      <Color Name="TabItemDisabled">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF7C6F64" />
+
+      </Color>
+
+      <Color Name="HyperlinkMouseOver">
+
+        <Background Type="CT_RAW" Source="FF458588" />
+
+      </Color>
+
+      <Color Name="Hyperlink">
+
+        <Background Type="CT_RAW" Source="FF076678" />
+
+      </Color>
+
+      <Color Name="HyperlinkDisabled">
+
+        <Background Type="CT_RAW" Source="FF076678" />
+
+      </Color>
+
+      <Color Name="Dialog">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="GridSplitter">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="SplitBar">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="TimelinePropertyXamlBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="Toolbar">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ToolWindowShelf">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="Glyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="GlyphMouseOver">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="InteractiveIconMouseOver">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ToggleDisabled">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ToggleBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ToggleDisabledBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ToggleMouseOverBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ToggleOuterBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ToggleSelectedBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="MenuSeparator">
+
+        <Background Type="CT_RAW" Source="FF888888" />
+
+      </Color>
+
+      <Color Name="AnimationRecordingIndication">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ComboBoxMouseOverBorder">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="DialogExpanderGlyphMouseOver">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ListItemBorder">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ListItemDisabledBorder">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ListItemSearchResultDisabled">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ListItemSearchResultBorder">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ListItemTier1Border">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="LivePropertyExplorerResourceReference">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="StructureViewChildSelected">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="StructureViewDropTargetSplit">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="StructureViewInsertionContainer">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="TimelineDurationBarIterationDivider">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="TimelineDurationBarKeyframeGripper">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="TimelineDurationBarLiveIteration">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="TimelineDurationBarLiveIterationDivider">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="TimelineDurationBarLiveIterationLabel">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="TimelineDurationLiveKeyframe">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="TimelineElementXamlBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="TimelineKeyframeSelected">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ToolbarAsset">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="CommonControls" GUID="{C01072A1-A915-4ABF-89B7-E2F9E8EC4C7F}">
+
+      <Color Name="FocusVisual">
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="InnerTabActiveText">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="InnerTabInactiveHoverText">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="InnerTabInactiveText">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="ComboBoxGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ComboBoxGlyphDisabled">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ComboBoxGlyphFocused">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ComboBoxGlyphHover">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ComboBoxGlyphPressed">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ComboBoxListItemText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ComboBoxText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ComboBoxTextDisabled">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ComboBoxTextFocused">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ComboBoxTextHover">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ComboBoxTextPressed">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="Button">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ButtonDefault">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ButtonFocused">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ButtonPressed">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ButtonHover">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ButtonBorderHover">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="ComboBoxBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ComboBoxBackgroundDisabled">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ComboBoxBackgroundFocused">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ComboBoxBackgroundHover">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ComboBoxBackgroundPressed">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ComboBoxGlyphBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ComboBoxGlyphBackgroundDisabled">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ComboBoxGlyphBackgroundFocused">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ComboBoxGlyphBackgroundHover">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ComboBoxGlyphBackgroundPressed">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ComboBoxListBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ComboBoxSelection">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ComboBoxBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ComboBoxBorderDisabled">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ComboBoxBorderFocused">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ComboBoxBorderHover">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ComboBoxBorderPressed">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ComboBoxGlyphBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ComboBoxGlyphBorderDisabled">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ComboBoxGlyphBorderFocused">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ComboBoxGlyphBorderPressed">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ComboBoxListBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ComboBoxSeparator">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ComboBoxSeparatorDisabled">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ComboBoxSeparatorFocused">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ComboBoxSeparatorHover">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ComboBoxSeparatorPressed">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="TextBoxBackground">
+
+        <Background Type="CT_RAW" Source="053C3836" />
+
+      </Color>
+
+      <Color Name="TextBoxBackgroundDisabled">
+
+        <Background Type="CT_RAW" Source="053C3836" />
+
+      </Color>
+
+      <Color Name="TextBoxBackgroundFocused">
+
+        <Background Type="CT_RAW" Source="053C3836" />
+
+      </Color>
+
+      <Color Name="TextBoxBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="TextBoxBorderFocused">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="TextBoxText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="TextBoxTextFocused">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ComboBoxListItemTextHover">
+
+        <Background Type="CT_RAW" Source="FFAF3A03" />
+
+      </Color>
+
+      <Color Name="ComboBoxListItemBackgroundHover">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="ComboBoxListItemBorderHover">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="InnerTabInactiveHoverBackground">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="InnerTabInactiveHoverBorder">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="ComboBoxTextInputSelection">
+
+        <Background Type="CT_RAW" Source="80689D6A" />
+
+      </Color>
+
+      <Color Name="ComboBoxListBackgroundShadow">
+
+        <Background Type="CT_RAW" Source="30F9F5D7" />
+
+      </Color>
+
+      <Color Name="ButtonDisabled">
+
+        <Background Type="CT_RAW" Source="FF5F6A79" />
+
+        <Foreground Type="CT_RAW" Source="FFFFFFFF" />
+
+      </Color>
+
+      <Color Name="CheckBoxBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="CheckBoxBackgroundDisabled">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="CheckBoxBackgroundFocused">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="CheckBoxBackgroundHover">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="CheckBoxBackgroundPressed">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="CheckBoxBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="CheckBoxBorderDisabled">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="CheckBoxBorderFocused">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="CheckBoxBorderHover">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="CheckBoxBorderPressed">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="CheckBoxGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="CheckBoxGlyphDisabled">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="CheckBoxGlyphFocused">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="CheckBoxGlyphHover">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="CheckBoxGlyphPressed">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="CheckBoxText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="CheckBoxTextDisabled">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="CheckBoxTextFocused">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="CheckBoxTextHover">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="CheckBoxTextPressed">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="CommonDocument" GUID="{72EB4027-F4AE-4B6C-9CC2-DFD5B49D9415}">
+
+      <Color Name="Caption">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="Container">
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="GridHeadingHoverText">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="HeaderText">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="Page">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="StatusBannerError">
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="StatusBannerInfo">
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="StatusBannerProgress">
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="StatusBannerSuccess">
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="TileViewText">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="TileViewTextFocused">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="TileViewTextHover">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="TileViewTextPressed">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="TileViewTextSelected">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="TileViewTextUnfocused">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="ListItemText">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="ListItemTextFocused">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="ListItemTextHover">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="ListItemTextPressed">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="ListItemTextUnfocused">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="GridHeadingBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="TitleText">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="InnerTabInactiveHoverText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="InnerTabTextFocused">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="InnerTabTextHover">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="InnerTabTextPressed">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ListItemBackgroundPressed">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="ListItemBackgroundSelected">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="ListItemBorderFocused">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="ListItemBorderPressed">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="ListItemBorderSelected">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="ListItemGlyphFocused">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="ListItemGlyphHover">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="ListItemGlyphPressed">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="TileViewBackgroundPressed">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="TileViewBackgroundSelected">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="TileViewBorderFocused">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="TileViewBorderHover">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="TileViewBorderPressed">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="TileViewBorderSelected">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="ListItemTextSelected">
+
+        <Background Type="CT_RAW" Source="FFAF3A03" />
+
+      </Color>
+
+      <Color Name="ListItemBackgroundFocused">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="ListItemBackgroundHover">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="ListItemBorderHover">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="TileViewBackgroundFocused">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="TileViewBackgroundHover">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="HyperlinkHover">
+
+        <Background Type="CT_RAW" Source="FF458588" />
+
+      </Color>
+
+      <Color Name="HyperlinkPressed">
+
+        <Background Type="CT_RAW" Source="FF458588" />
+
+      </Color>
+
+      <Color Name="Hyperlink">
+
+        <Background Type="CT_RAW" Source="FF076678" />
+
+      </Color>
+
+      <Color Name="HyperlinkDisabled">
+
+        <Background Type="CT_RAW" Source="FF076678" />
+
+      </Color>
+
+      <Color Name="InnerTabActiveIndicator">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="InnerTabSelectedIndicator">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="Diagnostics" GUID="{6F4C1845-5111-4F31-B204-47CB6A466EE8}">
+
+      <Color Name="ControlContent">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="ControlHeader">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="AdvancedListItemHover">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="AdvancedListItem">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FFD65D0E" />
+
+      </Color>
+
+      <Color Name="ButtonTextDisabled">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="AdvancedListItemSelected">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+        <Foreground Type="CT_RAW" Source="FFAF3A03" />
+
+      </Color>
+
+      <Color Name="ControlSelectedItem">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+        <Foreground Type="CT_RAW" Source="FFAF3A03" />
+
+      </Color>
+
+      <Color Name="TargetBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="TargetBorderHover">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="TargetBorderPressed">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ToolBorderHover">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="TargetHoverText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="AdvancedListItemLink">
+
+        <Background Type="CT_RAW" Source="FF076678" />
+
+      </Color>
+
+      <Color Name="ButtonBackgroundDisabled">
+
+        <Background Type="CT_RAW" Source="FF5F6A79" />
+
+      </Color>
+
+      <Color Name="TargetBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="TargetBackgroundHover">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="TargetBackgroundPressed">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="Environment" GUID="{624ED9C3-BDFD-41FA-96C3-7C824EA32E3D}">
+
+      <Color Name="LightCaption">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="MainWindowCloudEnvironmentActive">
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="MainWindowCloudEnvironmentInactive">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="PanelHyperlinkInsideSelection">
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="PanelHyperlinkInsideSelectionActive">
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="StartPageTextDate">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="ToolboxContent">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ComboBoxDisabledGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ComboBoxDisabledText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ComboBoxFocusedGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ComboBoxFocusedText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ComboBoxMouseDownText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ComboBoxMouseOverGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ComboBoxMouseOverText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="CommandBarOptionsGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="DropDownDisabledGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="DropDownDisabledText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="DropDownGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="DropDownMouseDownGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="DropDownMouseDownText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="DropDownMouseOverGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="DropDownMouseOverText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="DropDownText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ButtonText">
+
+        <Background Type="CT_RAW" Source="FFD65D0E" />
+
+      </Color>
+
+      <Color Name="AutoHideTabBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ButtonHighlight">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="DockTargetButtonBackgroundBegin">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="DockTargetButtonBackgroundEnd">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="DocWellOverflowButtonBackground">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="DocWellOverflowButtonMouseDownBackground">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="FileTabButtonDownInactive">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="FileTabButtonDownSelectedActive">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="FileTabButtonDownSelectedInactive">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="FileTabButtonDownSelectedInactiveBorder">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="FileTabButtonProvisionalDownSelectedActive">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="QuickCustomizeButton">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="StartPageButtonPinDown">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="StartPageButtonUnpinned">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="ToolWindowButtonDown">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="DocWellOverflowButtonMouseDownGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="DocWellOverflowButtonMouseOverGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="FileTabButtonDownInactiveGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="FileTabButtonDownSelectedActiveGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="FileTabButtonDownSelectedInactiveGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="FileTabButtonHoverInactiveGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="FileTabButtonHoverSelectedActiveGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="FileTabButtonHoverSelectedInactiveGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="FileTabButtonProvisionalDownInactiveGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="FileTabButtonProvisionalDownSelectedInactiveGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="FileTabButtonProvisionalHoverInactiveGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="FileTabButtonProvisionalHoverSelectedActiveGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="FileTabButtonProvisionalHoverSelectedInactiveGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="MainWindowButtonDownGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="MainWindowButtonHoverActiveGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="QuickCustomizeButtonGlyphHover">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="QuickCustomizeButtonTextHover">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ScrollBarArrowGlyphMouseOver">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ScrollBarArrowGlyphPressed">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="StartPageButtonTextHover">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ToolWindowButtonDownActiveGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ToolWindowButtonDownInactiveGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ToolWindowButtonHoverActiveGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ToolWindowButtonHoverInactiveGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="MainWindowButtonDown">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="MainWindowButtonHoverActive">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="DocWellOverflowButtonMouseOverBackground">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="DocWellOverflowButtonMouseOverBorder">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="FileTabButtonHoverInactive">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="FileTabButtonHoverInactiveBorder">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="FileTabButtonHoverSelectedActive">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="FileTabButtonHoverSelectedActiveBorder">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="FileTabButtonHoverSelectedInactive">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="FileTabButtonHoverSelectedInactiveBorder">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="FileTabButtonProvisionalHoverSelectedActive">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="FileTabButtonProvisionalHoverSelectedActiveBorder">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="FileTabButtonProvisionalHoverSelectedInactive">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="FileTabButtonProvisionalHoverSelectedInactiveBorder">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="FileTabButtonProvisionalHoverInactive">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="FileTabButtonProvisionalHoverInactiveBorder">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="StartPageButtonMouseOverBackgroundBegin">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="StartPageButtonMouseOverBackgroundEnd">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="StartPageButtonMouseOverBackgroundMiddle1">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="StartPageButtonMouseOverBackgroundMiddle2">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="StartPageButtonPinHover">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="ToolWindowButtonHoverActive">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="ToolWindowButtonHoverActiveBorder">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="ToolWindowButtonHoverInactive">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="ToolWindowButtonHoverInactiveBorder">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="ComboBoxBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ComboBoxButtonMouseDownBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ComboBoxButtonMouseOverBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ComboBoxFocusBox">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ComboBoxFocusedBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ComboBoxFocusedButtonBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ComboBoxMouseDownBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ComboBoxMouseOverBackgroundBegin">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ComboBoxMouseOverBackgroundEnd">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ComboBoxMouseOverBackgroundMiddle1">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ComboBoxMouseOverBackgroundMiddle2">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ComboBoxPopupBackgroundBegin">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ComboBoxPopupBackgroundEnd">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ComboBoxSelection">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="DropDownBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="DropDownButtonMouseDownBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="DropDownButtonMouseOverBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="DropDownDisabledBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="DropDownMouseDownBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="DropDownMouseOverBackgroundBegin">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="DropDownMouseOverBackgroundEnd">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="DropDownMouseOverBackgroundMiddle1">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="DropDownMouseOverBackgroundMiddle2">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="DropDownPopupBackgroundBegin">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="DropDownPopupBackgroundEnd">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ComboBoxBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ComboBoxButtonMouseDownSeparator">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ComboBoxButtonMouseOverSeparator">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ComboBoxDisabledBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ComboBoxFocusedBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ComboBoxFocusedButtonSeparator">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ComboBoxMouseOverBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="CommandBarSplitButtonSeparator">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="DropDownBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="DropDownDisabledBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="DropDownPopupBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="GridHeadingBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ScrollBar">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ScrollBarBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="WindowText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="FileTabActiveGroupTitleBackground">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="FileTabGroupTitleBackground">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="AutoHideTabBackgroundBegin">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="AutoHideTabBackgroundEnd">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="AutoHideTabMouseOverBackgroundBegin">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="AutoHideTabMouseOverBackgroundEnd">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="EnvironmentBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="EnvironmentBackgroundGradientBegin">
+
+        <Foreground Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="EnvironmentBackgroundGradientEnd">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="EnvironmentBackgroundGradientMiddle1">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="EnvironmentBackgroundGradientMiddle2">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="EnvironmentBackgroundTexture1">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="EnvironmentBackgroundTexture2">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ToolWindowTabBorder">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ToolWindowTabMouseOverBorder">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ToolWindowTabSeparator">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="FileTabActiveGroupBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ToolTip">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ToolTipBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ComboBoxItemMouseOverBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="DropDownButtonMouseDownSeparator">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="DropDownButtonMouseOverSeparator">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="DropDownMouseDownBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="DropDownMouseOverBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="TitleBarActiveBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ComboBoxItemTextInactive">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ControlLinkTextHover">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ControlLinkTextPressed">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="DiagReportLinkText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="DiagReportLinkTextHover">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="MainWindowActiveCaption">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="PanelTitleBarText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="StartPageTextBodyUnselected">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="StartPageTextControlLinkSelected">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="StartPageTextHeading">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="StartPageTextHeadingMouseOver">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="StartPageTextSubHeading">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="StartPageTextSubHeadingMouseOver">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="SearchBoxBackground">
+
+        <Background Type="CT_RAW" Source="053C3836" />
+
+      </Color>
+
+      <Color Name="SearchBoxMouseOverBackgroundBegin">
+
+        <Background Type="CT_RAW" Source="053C3836" />
+
+      </Color>
+
+      <Color Name="SearchBoxMouseOverBackgroundEnd">
+
+        <Background Type="CT_RAW" Source="053C3836" />
+
+      </Color>
+
+      <Color Name="SearchBoxMouseOverBackgroundMiddle1">
+
+        <Background Type="CT_RAW" Source="053C3836" />
+
+      </Color>
+
+      <Color Name="SearchBoxMouseOverBackgroundMiddle2">
+
+        <Background Type="CT_RAW" Source="053C3836" />
+
+      </Color>
+
+      <Color Name="SearchBoxPressedBackground">
+
+        <Background Type="CT_RAW" Source="053C3836" />
+
+      </Color>
+
+      <Color Name="BrandedUIBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ControlOutline">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="DebuggerDataTipActiveBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="PanelBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="SearchBoxBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="SearchBoxMouseOverBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="SearchBoxPressedBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="SplashScreenBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ToolboxDivider">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="GrayText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ToolWindowText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ComboBoxItemMouseOverBackground">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="Highlight">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="ComboBoxItemMouseOverText">
+
+        <Background Type="CT_RAW" Source="FFAF3A03" />
+
+      </Color>
+
+      <Color Name="HighlightText">
+
+        <Background Type="CT_RAW" Source="FFAF3A03" />
+
+      </Color>
+
+      <Color Name="ButtonFace">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="GridLine">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ToolWindowTabMouseOverText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ToolWindowTabSelectedActiveText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ToolWindowTabSelectedText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ScrollBarThumbBorder">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ScrollBarArrowBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ScrollBarThumbGlyphPressedBorder">
+
+        <Background Type="CT_RAW" Source="FF689D6A" />
+
+      </Color>
+
+      <Color Name="ScrollBarThumbPressedBorder">
+
+        <Background Type="CT_RAW" Source="FF689D6A" />
+
+      </Color>
+
+      <Color Name="ScrollBarThumbPressedBackground">
+
+        <Background Type="CT_RAW" Source="FF689D6A" />
+
+      </Color>
+
+      <Color Name="AutoHideResizeGrip">
+
+        <Background Type="CT_RAW" Source="99D5C4A1" />
+
+      </Color>
+
+      <Color Name="AutoHideResizeGripDisabled">
+
+        <Background Type="CT_RAW" Source="99D5C4A1" />
+
+      </Color>
+
+      <Color Name="ScrollBarArrowDisabledBackground">
+
+        <Background Type="CT_RAW" Source="99D5C4A1" />
+
+      </Color>
+
+      <Color Name="ScrollBarDisabledBackground">
+
+        <Background Type="CT_RAW" Source="99D5C4A1" />
+
+      </Color>
+
+      <Color Name="ScrollBarThumbDisabled">
+
+        <Background Type="CT_RAW" Source="99D5C4A1" />
+
+      </Color>
+
+      <Color Name="ScrollBarThumbGlyph">
+
+        <Background Type="CT_RAW" Source="99D5C4A1" />
+
+      </Color>
+
+      <Color Name="ScrollBarThumbBackground">
+
+        <Background Type="CT_RAW" Source="99D5C4A1" />
+
+      </Color>
+
+      <Color Name="ScrollBarArrowPressedBackground">
+
+        <Background Type="CT_RAW" Source="FFBDAE93" />
+
+      </Color>
+
+      <Color Name="ScrollBarArrowMouseOverBackground">
+
+        <Background Type="CT_RAW" Source="FFBDAE93" />
+
+      </Color>
+
+      <Color Name="ScrollBarThumbGlyphMouseOverBorder">
+
+        <Background Type="CT_RAW" Source="FFBDAE93" />
+
+      </Color>
+
+      <Color Name="ScrollBarThumbMouseOverBackground">
+
+        <Background Type="CT_RAW" Source="FFBDAE93" />
+
+      </Color>
+
+      <Color Name="ScrollBarThumbMouseOverBorder">
+
+        <Background Type="CT_RAW" Source="FFBDAE93" />
+
+      </Color>
+
+      <Color Name="BrandedUIBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="TitleBarActiveGradientBegin">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="TitleBarActiveGradientEnd">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="TitleBarActiveGradientMiddle1">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="TitleBarActiveGradientMiddle2">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ToolWindowBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ToolboxHeadingAccent">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ToolboxHeadingBegin">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ToolboxHeadingEnd">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="TitleBarActiveText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="TitleBarInactiveText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ToolWindowButtonActiveGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ToolWindowButtonInActiveGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="StatusBarBuilding">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="StatusBarDefault">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="StatusBarNoSolution">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="StatusBarDebugging">
+
+        <Background Type="CT_RAW" Source="FFAF3A03" />
+
+        <Foreground Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="StatusBarText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="FileTabProvisionalSelectedActive">
+
+        <Background Type="CT_RAW" Source="FFF2E5BC" />
+
+      </Color>
+
+      <Color Name="FileTabSelectedBackground">
+
+        <Background Type="CT_RAW" Source="FFF2E5BC" />
+
+      </Color>
+
+      <Color Name="FileTabSelectedGradientBottom">
+
+        <Background Type="CT_RAW" Source="FFF2E5BC" />
+
+      </Color>
+
+      <Color Name="FileTabSelectedGradientMiddle1">
+
+        <Background Type="CT_RAW" Source="FFF2E5BC" />
+
+      </Color>
+
+      <Color Name="FileTabSelectedGradientMiddle2">
+
+        <Background Type="CT_RAW" Source="FFF2E5BC" />
+
+      </Color>
+
+      <Color Name="FileTabSelectedGradientTop">
+
+        <Background Type="CT_RAW" Source="FFF2E5BC" />
+
+      </Color>
+
+      <Color Name="FileTabDocumentBorderBackground">
+
+        <Background Type="CT_RAW" Source="FFD65D0E" />
+
+      </Color>
+
+      <Color Name="FileTabIndicatorTextSelectedActive">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="FileTabButtonSelectedActiveGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="FileTabSelectedText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="FileTabProvisionalSelectedActiveForeground">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="FileTabButtonProvisionalSelectedActiveGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="FileTabBorder">
+
+        <Background Type="CT_RAW" Source="00F9F5D7" />
+
+      </Color>
+
+      <Color Name="FileTabInactiveBorder">
+
+        <Background Type="CT_RAW" Source="00F9F5D7" />
+
+      </Color>
+
+      <Color Name="FileTabInactiveDocumentBorderEdge">
+
+        <Background Type="CT_RAW" Source="00F9F5D7" />
+
+      </Color>
+
+      <Color Name="FileTabBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="FileTabInactiveDocumentBorderBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="FileTabInactiveGradientBottom">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="FileTabInactiveGradientTop">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="FileTabProvisionalInactive">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="FileTabProvisionalInactiveBorder">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="FileTabProvisionalSelectedInactive">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="FileTabProvisionalSelectedInactiveBorder">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="AutoHideTabText">
+
+        <Background Type="CT_RAW" Source="FF7C6F64" />
+
+      </Color>
+
+      <Color Name="FileTabButtonProvisionalInactiveGlyph">
+
+        <Background Type="CT_RAW" Source="FF7C6F64" />
+
+      </Color>
+
+      <Color Name="FileTabInactiveGlyph">
+
+        <Background Type="CT_RAW" Source="FF7C6F64" />
+
+      </Color>
+
+      <Color Name="FileTabInactiveText">
+
+        <Background Type="CT_RAW" Source="FF7C6F64" />
+
+      </Color>
+
+      <Color Name="FileTabLastActiveText">
+
+        <Background Type="CT_RAW" Source="FF7C6F64" />
+
+      </Color>
+
+      <Color Name="FileTabProvisionalInactiveForeground">
+
+        <Background Type="CT_RAW" Source="FF7C6F64" />
+
+      </Color>
+
+      <Color Name="FileTabProvisionalSelectedInactiveForeground">
+
+        <Background Type="CT_RAW" Source="FF7C6F64" />
+
+      </Color>
+
+      <Color Name="FileTabText">
+
+        <Background Type="CT_RAW" Source="FF7C6F64" />
+
+      </Color>
+
+      <Color Name="FileTabParentText">
+
+        <Background Type="CT_RAW" Source="FF928374" />
+
+      </Color>
+
+      <Color Name="PanelHyperlinkHover">
+
+        <Background Type="CT_RAW" Source="FF458588" />
+
+      </Color>
+
+      <Color Name="PanelHyperlinkPressed">
+
+        <Background Type="CT_RAW" Source="FF458588" />
+
+      </Color>
+
+      <Color Name="ControlLinkText">
+
+        <Background Type="CT_RAW" Source="FF076678" />
+
+      </Color>
+
+      <Color Name="EditorExpansionLink">
+
+        <Background Type="CT_RAW" Source="FF076678" />
+
+      </Color>
+
+      <Color Name="HelpHowDoIPaneLink">
+
+        <Background Type="CT_RAW" Source="FF076678" />
+
+      </Color>
+
+      <Color Name="HelpHowDoITaskLink">
+
+        <Background Type="CT_RAW" Source="FF076678" />
+
+      </Color>
+
+      <Color Name="HelpSearchResultLinkSelected">
+
+        <Background Type="CT_RAW" Source="FF076678" />
+
+      </Color>
+
+      <Color Name="HelpSearchResultLinkUnselected">
+
+        <Background Type="CT_RAW" Source="FF076678" />
+
+      </Color>
+
+      <Color Name="PanelHyperlink">
+
+        <Background Type="CT_RAW" Source="FF076678" />
+
+      </Color>
+
+      <Color Name="PanelHyperlinkDisabled">
+
+        <Background Type="CT_RAW" Source="FF076678" />
+
+      </Color>
+
+      <Color Name="PanelHyperlinkInsideSelectionInactive">
+
+        <Foreground Type="CT_RAW" Source="FF076678" />
+
+      </Color>
+
+      <Color Name="AccentMedium">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="AccentPale">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="AppWorkspace">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ComboBoxDisabledBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="CommandBarCheckBoxDisabled">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="CommandBarGradientBegin">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="CommandBarGradientEnd">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="CommandBarGradientMiddle">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="CommandBarMouseOverUnfocused">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="CommandBarOptionsBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="CommandBarOptionsMouseDownBackgroundBegin">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="CommandBarOptionsMouseDownBackgroundEnd">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="CommandBarOptionsMouseDownBackgroundMiddle">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="CommandBarOptionsMouseOverBackgroundBegin">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="CommandBarOptionsMouseOverBackgroundEnd">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="CommandBarOptionsMouseOverBackgroundMiddle1">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="CommandBarOptionsMouseOverBackgroundMiddle2">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="CommandBarToolBarBorder">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="CommandShelfBackgroundGradientBegin">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="CommandShelfBackgroundGradientEnd">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="CommandShelfBackgroundGradientMiddle">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="CommandShelfHighlightGradientBegin">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="CommandShelfHighlightGradientEnd">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="CommandShelfHighlightGradientMiddle">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="CompletionBorder">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="DebuggerDataTipInactiveBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="EditorAdditionalContentBorder">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="FileTabScrollBarArrowGlyphHover">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="FileTabScrollBarThumbHover">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="Halo">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="HorizontalResizeGrip">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="InactiveCaption">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="MainWindowInactiveCaption">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="PanelSeparator">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="PanelSubGroupSeparator">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="PanelTitleBar">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="PanelTitleBarUnselected">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ProjectDesignerBackgroundGradientBegin">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ProjectDesignerBackgroundGradientEnd">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ProjectDesignerBorderInside">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ProjectDesignerBorderOutside">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ProjectDesignerContentsBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ProjectDesignerTabBackgroundGradientBegin">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ProjectDesignerTabBackgroundGradientEnd">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ProjectDesignerTabSepBottomGradientBegin">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ProjectDesignerTabSepTopGradientEnd">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="TitleBarDragHandleActive">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="TitleBarInactive">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="TitleBarInactiveGradientBegin">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="TitleBarInactiveGradientEnd">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ToolboxSelectedHeadingBegin">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ToolboxSelectedHeadingEnd">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ToolboxSelectedHeadingMiddle1">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ToolboxSelectedHeadingMiddle2">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ToolWindowButtonInactive">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ToolWindowButtonInactiveBorder">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ToolWindowFloatingFrame">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ToolWindowFloatingFrameInactive">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="VerticalResizeGripBegin">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="VerticalResizeGripEnd">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="VerticalResizeGripMiddle">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="CommandBarTextMouseDown">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="FileTabIndicatorTextSelectedInactive">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="MainWindowButtonActiveGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="MainWindowButtonInactiveGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="TitleBarActive">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ButtonShadow">
+
+        <Background Type="CT_RAW" Source="30F9F5D7" />
+
+      </Color>
+
+      <Color Name="DropShadowBackground">
+
+        <Background Type="CT_RAW" Source="30F9F5D7" />
+
+      </Color>
+
+      <Color Name="AutoHideTabMouseOverBorder">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="MainWindowButtonHoverInactiveGlyph">
+
+        <Background Type="CT_RAW" Source="FFFFFFFF" />
+
+      </Color>
+
+      <Color Name="MainWindowButtonHoverInactive">
+
+        <Background Type="CT_RAW" Source="FF4C5561" />
+
+      </Color>
+
+      <Color Name="ToolTipHintText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="CommandBarCheckBox">
+
+        <Background Type="CT_RAW" Source="FF424242" />
+
+      </Color>
+
+      <Color Name="CommandBarMenuBackgroundGradientBegin">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="CommandBarMenuBackgroundGradientEnd">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="CommandBarMenuIconBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="CommandBarSelectedIcon">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="CommandBarSelectedIconBorder">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="CommandBarSelectedIconDisabledBorder">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="Menu">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="CommandBarMenuScrollGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="CommandBarMenuSubmenuGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="CommandBarSplitButtonGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="CommandBarTextActive">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="CommandBarTextInactive">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="CommandBarMenuItemMouseOver">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+        <Foreground Type="CT_RAW" Source="FFAF3A03" />
+
+      </Color>
+
+      <Color Name="DebuggerDataTipActiveHighlight">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="ToolboxContentMouseOver">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+        <Foreground Type="CT_RAW" Source="FFAF3A03" />
+
+      </Color>
+
+      <Color Name="ToolboxDisabledContentMouseOver">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="CommandBarMenuMouseDownGlyph">
+
+        <Background Type="CT_RAW" Source="FFAF3A03" />
+
+      </Color>
+
+      <Color Name="CommandBarMenuMouseOverGlyph">
+
+        <Background Type="CT_RAW" Source="FFAF3A03" />
+
+      </Color>
+
+      <Color Name="CommandBarMenuMouseOverSubmenuGlyph">
+
+        <Background Type="CT_RAW" Source="FFAF3A03" />
+
+      </Color>
+
+      <Color Name="CommandBarMenuSubmenuGlyphHover">
+
+        <Background Type="CT_RAW" Source="FFAF3A03" />
+
+      </Color>
+
+      <Color Name="CommandBarSplitButtonMouseDownGlyph">
+
+        <Background Type="CT_RAW" Source="FFAF3A03" />
+
+      </Color>
+
+      <Color Name="CommandBarSplitButtonMouseOverGlyph">
+
+        <Background Type="CT_RAW" Source="FFAF3A03" />
+
+      </Color>
+
+      <Color Name="CommandBarMenuSeparator">
+
+        <Background Type="CT_RAW" Source="FF888888" />
+
+      </Color>
+
+      <Color Name="CommandBarToolBarSeparator">
+
+        <Background Type="CT_RAW" Source="FF888888" />
+
+      </Color>
+
+      <Color Name="CommandBarToolBarSeparatorHighlight">
+
+        <Background Type="CT_RAW" Source="FF888888" />
+
+      </Color>
+
+      <Color Name="CommandBarFrameControlHover">
+
+        <Background Type="CT_RAW" Source="FFDFDCC1" />
+
+      </Color>
+
+      <Color Name="CommandBarHover">
+
+        <Background Type="CT_RAW" Source="FFDFDCC1" />
+
+      </Color>
+
+      <Color Name="CommandBarHoverOverSelected">
+
+        <Background Type="CT_RAW" Source="FFDFDCC1" />
+
+      </Color>
+
+      <Color Name="CommandBarHoverOverSelectedIcon">
+
+        <Background Type="CT_RAW" Source="FFDFDCC1" />
+
+      </Color>
+
+      <Color Name="CommandBarMouseDownBackgroundBegin">
+
+        <Background Type="CT_RAW" Source="FFDFDCC1" />
+
+      </Color>
+
+      <Color Name="CommandBarMouseDownBackgroundEnd">
+
+        <Background Type="CT_RAW" Source="FFDFDCC1" />
+
+      </Color>
+
+      <Color Name="CommandBarMouseDownBackgroundMiddle">
+
+        <Background Type="CT_RAW" Source="FFDFDCC1" />
+
+      </Color>
+
+      <Color Name="CommandBarMouseDownBorder">
+
+        <Background Type="CT_RAW" Source="FFDFDCC1" />
+
+      </Color>
+
+      <Color Name="CommandBarMouseOverBackgroundBegin">
+
+        <Background Type="CT_RAW" Source="FFDFDCC1" />
+
+      </Color>
+
+      <Color Name="CommandBarMouseOverBackgroundEnd">
+
+        <Background Type="CT_RAW" Source="FFDFDCC1" />
+
+      </Color>
+
+      <Color Name="CommandBarMouseOverBackgroundGradient">
+
+        <Background Type="CT_RAW" Source="FFDFDCC1" />
+
+      </Color>
+
+      <Color Name="CommandBarMouseOverBackgroundMiddle1">
+
+        <Background Type="CT_RAW" Source="FFDFDCC1" />
+
+      </Color>
+
+      <Color Name="CommandBarMouseOverBackgroundMiddle2">
+
+        <Background Type="CT_RAW" Source="FFDFDCC1" />
+
+      </Color>
+
+      <Color Name="CommandBarSelected">
+
+        <Background Type="CT_RAW" Source="FFDFDCC1" />
+
+      </Color>
+
+      <Color Name="StartPageTextControlLinkSelectedHover">
+
+        <Background Type="CT_RAW" Source="FFDFDCC1" />
+
+      </Color>
+
+      <Color Name="CommandBarCheckBoxMouseOver">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="CommandBarTextHover">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="CommandBarTextHoverOverSelected">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="CommandBarTextSelected">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ControlEditRequiredBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="Dialog">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="DockTargetGlyphBackgroundBegin">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="DockTargetGlyphBackgroundEnd">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="EditorExpansionFill">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="NewProjectItemSelected">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="NewProjectItemSelectedBorder">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="NewProjectProviderHoverBegin">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="NewProjectProviderHoverEnd">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="NewProjectProviderHoverMiddle1">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="NewProjectProviderHoverMiddle2">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="PageSideBarExpanderHeaderHover">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="PageSideBarExpanderHeaderPressed">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="PanelDisabledHyperlinkInsideSelectionActive">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="PanelDisabledHyperlinkInsideSelectionInactive">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ProjectDesignerTabSelectedHighlight1">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ProjectDesignerTabSelectedHighlight2">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="StartPageSelectedItemBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="StartPageSelectedItemStroke">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="StartPageTabMouseOverBackgroundBegin">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="StartPageTabMouseOverBackgroundEnd">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="StartPageUnselectedItemBackgroundBegin">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ToolWindowBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ToolWindowContentGrid">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ToolWindowTabSelectedBorder">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ToolWindowTabSelectedTab">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="Window">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="WindowFrame">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ToolWindowTabGradientBegin">
+
+        <Background Type="CT_RAW" Source="33808080" />
+
+      </Color>
+
+      <Color Name="ToolWindowTabGradientEnd">
+
+        <Background Type="CT_RAW" Source="33808080" />
+
+      </Color>
+
+      <Color Name="ToolWindowTabMouseOverBackgroundBegin">
+
+        <Background Type="CT_RAW" Source="33808080" />
+
+      </Color>
+
+      <Color Name="ToolWindowTabMouseOverBackgroundEnd">
+
+        <Background Type="CT_RAW" Source="33808080" />
+
+      </Color>
+
+      <Color Name="ToolWindowTabText">
+
+        <Background Type="CT_RAW" Source="BF3C3836" />
+
+      </Color>
+
+      <Color Name="ComboBoxMouseDownBorder">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ComboBoxMouseDownGlyph">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="StatusBarHighlight">
+
+        <Background Type="CT_RAW" Source="1FFFFFFF" />
+
+      </Color>
+
+      <Color Name="CommandBarMenuItemMouseOverBorder">
+
+        <Background Type="CT_RAW" Source="80EBDBB2" />
+
+      </Color>
+
+      <Color Name="CommandBarBorder">
+
+        <Background Type="CT_RAW" Source="1A000000" />
+
+      </Color>
+
+      <Color Name="CommandBarHoverOverSelectedIconBorder">
+
+        <Background Type="CT_RAW" Source="1A000000" />
+
+      </Color>
+
+      <Color Name="CommandBarSelectedBorder">
+
+        <Background Type="CT_RAW" Source="1A000000" />
+
+      </Color>
+
+      <Color Name="FileTabProvisionalSelectedActiveBorder">
+
+        <Background Type="CT_RAW" Source="FFF2E5BC" />
+
+      </Color>
+
+      <Color Name="FileTabSelectedBorder">
+
+        <Background Type="CT_RAW" Source="FFF2E5BC" />
+
+      </Color>
+
+      <Color Name="FileTabProvisionalHover">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="FileTabProvisionalHoverBorder">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="FileTabHotGradientBottom">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="FileTabHotGradientTop">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="AutoHideTabMouseOverText">
+
+        <Background Type="CT_RAW" Source="FF7C6F64" />
+
+      </Color>
+
+      <Color Name="FileTabButtonProvisionalHoverGlyph">
+
+        <Background Type="CT_RAW" Source="FF7C6F64" />
+
+      </Color>
+
+      <Color Name="FileTabHotGlyph">
+
+        <Background Type="CT_RAW" Source="FF7C6F64" />
+
+      </Color>
+
+      <Color Name="FileTabHotText">
+
+        <Background Type="CT_RAW" Source="FF7C6F64" />
+
+      </Color>
+
+      <Color Name="FileTabProvisionalHoverForeground">
+
+        <Background Type="CT_RAW" Source="FF7C6F64" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="Header" GUID="{4997F547-1379-456E-B985-2F413CDFA536}">
+
+      <Color Name="Default">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="MouseOver">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="MouseOverGlyph">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="MouseDown">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="SeparatorLine">
+
+        <Background Type="CT_RAW" Source="FF888888" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="IntelliTrace" GUID="{FFA74B06-E011-49BE-A58C-3EFAA4B957D5}">
+
+      <Color Name="DebugHistoryControlPanel">
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="ReportHeaderActive">
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="IntelliTraceTImelineBreakpointBorder">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="IntelliTraceTimelineBreakpointFill">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="IntelliTraceTimelineExceptionBorder">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="IntelliTraceTimelineExceptionFill">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="ManifestDesigner" GUID="{B239F458-9F75-4376-959B-4D48B89337F4}">
+
+      <Color Name="Background">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="DescriptionPane">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="TabActive">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="TabInactive">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="TabMouseOver">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="NewProjectDialog" GUID="{C36C426E-31C9-4048-84CF-31C111D65EC0}">
+
+      <Color Name="BackgroundLowerRegion">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="CheckBoxMouseOver">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="Content">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="ContentMouseOver">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="Details">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="ImageBorder">
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="TextBoxBackground">
+
+        <Background Type="CT_RAW" Source="053C3836" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="TreeArrow">
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="Wonderbar">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="WonderbarMouseOver">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="ContentInactiveSelected">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+        <Foreground Type="CT_RAW" Source="FFD65D0E" />
+
+      </Color>
+
+      <Color Name="TextBoxSelection">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="TextBoxFocused">
+
+        <Background Type="CT_RAW" Source="053C3836" />
+
+      </Color>
+
+      <Color Name="TextBoxDisabledBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="TextBoxDisabled">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ContentSelected">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+        <Foreground Type="CT_RAW" Source="FFAF3A03" />
+
+      </Color>
+
+      <Color Name="WonderbarTreeSelected">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+        <Foreground Type="CT_RAW" Source="FFAF3A03" />
+
+      </Color>
+
+      <Color Name="WonderbarTreeInactiveSelected">
+
+        <Foreground Type="CT_RAW" Source="FFAF3A03" />
+
+      </Color>
+
+      <Color Name="HyperlinkHover">
+
+        <Background Type="CT_RAW" Source="FF458588" />
+
+      </Color>
+
+      <Color Name="Hyperlink">
+
+        <Background Type="CT_RAW" Source="FF076678" />
+
+      </Color>
+
+      <Color Name="Background">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="CheckBox">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="WonderbarSelectedBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ContentSelectedBorder">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="InputFocusBorder">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="NotificationBubble" GUID="{800C5171-6625-4A74-B3E2-A6CD0B4698D4}">
+
+      <Color Name="NotificationBubbleForeground">
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="NotificationBubbleWindowButton">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="NotificationBubbleCloseButtonGlyph">
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="NotificationBubbleCloseButtonHoverGlyph">
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="NotificationBubbleCloseButtonPressedGlyph">
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="NotificationBubbleWindowButtonDownGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="NotificationBubbleWindowButtonHoverGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="NotificationBubbleWindowButtonHoverBorder">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="NotificationBubbleHyperlink">
+
+        <Background Type="CT_RAW" Source="FF076678" />
+
+      </Color>
+
+      <Color Name="NotificationBubbleWindowButtonHover">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="NotificationBubbleWindowPanel">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="PackageManifestEditor" GUID="{3F27D653-86E6-4A04-ADB6-A35EFA6C8F05}">
+
+      <Color Name="CategoryTab">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="MouseOverCategoryTab">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="EditorContent">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="CheckBox">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="CheckBoxMouseOver">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="TextBoxDisabled">
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="TextBoxSelection">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="TextBoxBackground">
+
+        <Background Type="CT_RAW" Source="053C3836" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="TextBoxBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="ProjectDesigner" GUID="{EF1A2D2C-5D16-4DDB-8D04-79D0F6C1C56E}">
+
+      <Color Name="CategoryTab">
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="MouseOverCategoryTab">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="SelectedCategoryTab">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="SharePointTools" GUID="{7E8DA76D-24B4-447C-8ECE-FF8E0E73F0D4}">
+
+      <Color Name="DesignerDefaultTab">
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="DesignerMouseOverTab">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="ThemedDialog" GUID="{5E04B2A9-E443-48DB-8791-63A2A71CFBD7}">
+
+      <Color Name="ActionButtonText">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="GridHeadingHoverText">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="HeaderText">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="ListBox">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="PromotionBoxText">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="StartWindowDescription">
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="WindowButtonGlyph">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="WindowPanel">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="ActionButtonTextActive">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="ListItemMouseOver">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="StartWindowDescriptionHover">
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="SelectedItemInactive">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+        <Foreground Type="CT_RAW" Source="FFD65D0E" />
+
+      </Color>
+
+      <Color Name="CloseWindowButtonHover">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="TemplateNewTag">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="TemplateNewTagSelected">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="WindowButtonDownGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="WindowButtonHoverGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="WindowButtonDown">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="WindowButtonHover">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="GridHeadingBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ListItemDisabledText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ListBoxBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="SelectedItemActive">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+        <Foreground Type="CT_RAW" Source="FFAF3A03" />
+
+      </Color>
+
+      <Color Name="StartWindowDescriptionActive">
+
+        <Foreground Type="CT_RAW" Source="FFAF3A03" />
+
+      </Color>
+
+      <Color Name="ActionButtonBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ActionButtonStroke">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ActionButtonStrokeHover">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="WindowButton">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="WindowBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="HyperlinkHover">
+
+        <Background Type="CT_RAW" Source="FF458588" />
+
+      </Color>
+
+      <Color Name="HyperlinkPressed">
+
+        <Background Type="CT_RAW" Source="FF458588" />
+
+      </Color>
+
+      <Color Name="Hyperlink">
+
+        <Background Type="CT_RAW" Source="FF076678" />
+
+      </Color>
+
+      <Color Name="HyperlinkDisabled">
+
+        <Background Type="CT_RAW" Source="FF076678" />
+
+      </Color>
+
+      <Color Name="WizardFooter">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="TagBackground">
+
+        <Background Type="CT_RAW" Source="FF5F6A79" />
+
+      </Color>
+
+      <Color Name="TagText">
+
+        <Background Type="CT_RAW" Source="FFFFFFFF" />
+
+      </Color>
+
+      <Color Name="SectionDivider">
+
+        <Background Type="CT_RAW" Source="FF888888" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="TreeView" GUID="{92ECF08E-8B13-4CF4-99E9-AE2692382185}">
+
+      <Color Name="DragOverItem">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="Glyph">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="SelectedItemInactive">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+        <Foreground Type="CT_RAW" Source="FFD65D0E" />
+
+      </Color>
+
+      <Color Name="SelectedItemInactiveGlyph">
+
+        <Background Type="CT_RAW" Source="FFD65D0E" />
+
+      </Color>
+
+      <Color Name="SelectedItemInactiveGlyphMouseOver">
+
+        <Background Type="CT_RAW" Source="FFD65D0E" />
+
+      </Color>
+
+      <Color Name="Background">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="HighlightedSpan">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+        <Foreground Type="CT_RAW" Source="FFAF3A03" />
+
+      </Color>
+
+      <Color Name="SelectedItemActive">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+        <Foreground Type="CT_RAW" Source="FFAF3A03" />
+
+      </Color>
+
+      <Color Name="SelectedItemActiveGlyph">
+
+        <Background Type="CT_RAW" Source="FFAF3A03" />
+
+      </Color>
+
+      <Color Name="SelectedItemActiveGlyphMouseOver">
+
+        <Background Type="CT_RAW" Source="FFAF3A03" />
+
+      </Color>
+
+      <Color Name="FocusVisualBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="UserNotifications" GUID="{5D42B198-EFCA-431C-92AA-8B595D0D39C2}">
+
+      <Color Name="Content">
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="TitleMouseOverText">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="TitleSelectedText">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="TitleText">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="ToastGlyphButton">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="ToastMessageText">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="ToastTitleText">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="BadgeButtonCountActive">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="BadgeButtonCountInactive">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="BadgeButtonCountMouseDown">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ToastActionButton">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="BadgeButtonCountMouseOverActive">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="BadgeButtonCountMouseOverInactive">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="BadgeButtonCriticalActiveGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="BadgeButtonCriticalInactiveGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ToastActionButtonTextHover">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ToastActionButtonTextPressed">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ToastActionButtonBorderHover">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="NotificationMouseOverBackground">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="NotificationMouseOverBorder">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="NotificationSelectedBackground">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="NotificationSelectedBorder">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="NotificationGlyph">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="NotificationGlyphMouseDown">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="NotificationGlyphMouseDownBorder">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="NotificationGlyphMouseOver">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="NotificationGlyphMouseOverBorder">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ToastPanelBorder">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="IgnoredHyperlink">
+
+        <Background Type="CT_RAW" Source="FF076678" />
+
+      </Color>
+
+      <Color Name="ToastActionButtonDisabled">
+
+        <Background Type="CT_RAW" Source="FF5F6A79" />
+
+        <Foreground Type="CT_RAW" Source="FFFFFFFF" />
+
+      </Color>
+
+      <Color Name="IgnoredMouseOverBackground">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="IgnoredMouseOverBorder">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="VisualStudioInstaller" GUID="{53212856-7528-403D-84E6-76820F4CEF73}">
+
+      <Color Name="BodyText">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="HeaderText">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="PivotText">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="SectionHeaderText">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="Border">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="Background">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="Hyperlink">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="HyperlinkHover">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="HyperlinkPressed">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="VSSearch" GUID="{04BA5A31-6D4D-4225-9194-2E38A9175E31}">
+
+      <Color Name="WindowPanelText">
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="ListItemBorderHover">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="ListItemSupportTextHover">
+
+        <Background Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="WindowPanel">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="TabSelectionActive">
+
+        <Background Type="CT_RAW" Source="FFF2E5BC" />
+
+      </Color>
+
+      <Color Name="WindowPanelBorder">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="WindowPanelTabDivider">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ListItemBackgroundHover">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="Find" GUID="{4370282E-987E-4AC4-AD14-5FFED2AD1E14}">
+
+      <Color Name="UnfocusedDropdown">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ErrorBorder">
+
+        <Background Type="CT_RAW" Source="FF9D0006" />
+
+      </Color>
+
+      <Color Name="AlertBorder">
+
+        <Background Type="CT_RAW" Source="FFB57614" />
+
+      </Color>
+
+      <Color Name="DropDownMenuMouseDown">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+        <Foreground Type="CT_RAW" Source="FFAF3A03" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="Output Window" GUID="{9973EFDF-317D-431C-8BC1-5E88CBFD4F7F}">
+
+      <Color Name="Current List Location">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="Plain Text">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="Selected Text">
+
+        <Background Type="CT_RAW" Source="80689D6A" />
+
+      </Color>
+
+      <Color Name="Selected Text in High Contrast">
+
+        <Background Type="CT_RAW" Source="80689D6A" />
+
+      </Color>
+
+      <Color Name="Inactive Selected Text">
+
+        <Background Type="CT_RAW" Source="FFCBD9B4" />
+
+      </Color>
+
+      <Color Name="OutputError">
+
+        <Foreground Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="OutputHeading">
+
+        <Foreground Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="StartPage" GUID="{65D78F35-869E-4BF3-8E52-991FEE554A16}">
+
+      <Color Name="StartPageListItemHover">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="StartPageButton">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="StartPageButtonMouseDown">
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="StartPageButtonMouseOver">
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="StartPageCloseButtonDownGlyph">
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="StartPageCloseButtonGlyph">
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="StartPageCloseButtonHoverGlyph">
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ItemHeadingText">
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="StartPageCheckBoxCheckMark">
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="StartPageCheckBoxMouseOverCheckMark">
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="StartPageCheckBoxMouseOverText">
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="StartPageCheckBoxPressedCheckMark">
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="StartPageCheckBoxPressedText">
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="StartPageCheckBoxText">
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="StartPageListItem">
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="StartPageListItemGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="StartPageNewText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="StartPageSupportText">
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="StartPageSupportTextHover">
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="VideoRSSItemDuration">
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="VideoRSSItemDurationMouseOver">
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="VideoRSSItemDurationPressed">
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="VideoRSSItemTitle">
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="StartPagePartitionLine">
+
+        <Background Type="CT_RAW" Source="99D5C4A1" />
+
+      </Color>
+
+      <Color Name="VideoRSSItem">
+
+        <Background Type="CT_RAW" Source="99D5C4A1" />
+
+      </Color>
+
+      <Color Name="StartPageNewsBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="DefaultBannerLinkHover">
+
+        <Foreground Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="VideoRSSItemTitlePressed">
+
+        <Foreground Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="DefaultBannerLink">
+
+        <Foreground Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="DefaultBannerLinkPressed">
+
+        <Foreground Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="StartPageExpander">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="StartPageExpanderPressed">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="StartPageListItemPressed">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="StartPageNotificationDotBorder">
+
+        <Foreground Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="VideoRSSItemTitleMouseOver">
+
+        <Foreground Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="ThemedUtilityDialog" GUID="{E2961A72-48A5-4DA7-8168-1FEE490F78A7}">
+
+      <Color Name="ActiveCaption">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF504945" />
+
+      </Color>
+
+      <Color Name="WindowButton">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="WindowPanel">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="WindowBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="ClientDiagnosticsMemory" GUID="{4EC0C2E0-C165-47BE-9F29-2D2B73AD3E93}">
+
+      <Color Name="DropDownButton">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="SnapshotButton">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="SnapshotButtonActive">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="DropDownButtonHover">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="SnapshotButtonHover">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+        <Foreground Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="SnapshotButtonDisabled">
+
+        <Background Type="CT_RAW" Source="FF5F6A79" />
+
+      </Color>
+
+      <Color Name="TabHover">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="CodeSenseControls" GUID="{DE7B1121-99A4-4708-AEDF-15F40C9B332F}">
+
+      <Color Name="PopupPinButtonMouseDown">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="PopupPinButtonHover">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+        <Foreground Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="ItemSelectedText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ActionLink">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ActionLinkItem">
+
+        <Foreground Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="PopupHover">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="PopupSelected">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="PopupSelectedInactive">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="RankedItemsFifth">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="RankedItemsFourth">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="GraphDocumentColors" GUID="{0CD5AA2B-EF23-4997-80B5-7D0E8FE5B312}">
+
+      <Color Name="ExpandoButtonBackground">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="LinkNavigatorButtonFillEndColor">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="LinkNavigatorButtonFillStartColor">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="LinkNavigatorButtonStrokeEndColor">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="LinkNavigatorButtonStrokeStartColor">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="MultiOperationButtonPressedBackground">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="LinkNavigatorButtonHoverFillEndColor">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="LinkNavigatorButtonHoverFillStartColor">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="MultiOperationButtonMouseOverBackground">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="GlassHighlightEndColor">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="GlassHighlightStartColor">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="NoShapeSelectionBorder">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="NoShapeSelectionEndColor">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="NoShapeSelectionStartColor">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ProgressBarColor">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="SelectionBorder">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="SelectionBrush">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="GraphicsDesigners" GUID="{9CFDB8B3-48AA-4715-AC38-DDE2968D204F}">
+
+      <Color Name="DropDownButton">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="SnapshotButton">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="SnapshotButtonActive">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="SnapshotButtonHover">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="DropDownButtonHover">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="SnapshotButtonDisabled">
+
+        <Background Type="CT_RAW" Source="FF5F6A79" />
+
+      </Color>
+
+      <Color Name="ColorAdditionalSelectedWireframe">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ColorLassoOutline">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ColorLassoRectangle">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ColorLinkInvalidHighlight">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ColorLinkLiveHighlight">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ColorLinkNormalHighlight">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ColorLinkSelectedHighlight">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ColorLinkValidHighlight">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ColorManipulatorSelectedAxis">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ColorMeshPoint">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ColorNodeSelected">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ColorSelectedMaterial">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ColorSelectedMeshFace">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ColorSelectedMeshPoint">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ColorSelectedPolygonEdge">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ColorSelectedWireframe">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ColorWireframe">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ColorZAxis">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="FocusDots">
+
+        <Foreground Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="GridHeaderHover">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="InactiveSelectedBackgroundColor">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="MenuFocus">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="MenuHover">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="MouseOverBackgroundColor">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="Progress">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="SelectedBackgroundColor">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="TabHover">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="InfoBar" GUID="{832DF9D1-D9A9-4EB7-AD13-FF5B421F7432}">
+
+      <Color Name="Button">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="ButtonMouseDown">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="CloseButton">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="CloseButtonDownGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="CloseButtonHoverGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="CloseButtonHover">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="CloseButtonHoverBorder">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="ButtonMouseOver">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="InfoBarBorder">
+
+        <Background Type="CT_RAW" Source="80EBDBB2" />
+
+      </Color>
+
+      <Color Name="InfoBarBackground">
+
+        <Foreground Type="CT_RAW" Source="FFAF3A03" />
+
+      </Color>
+
+      <Color Name="Hyperlink">
+
+        <Foreground Type="CT_RAW" Source="FFAF3A03" />
+
+      </Color>
+
+      <Color Name="HyperlinkMouseDown">
+
+        <Foreground Type="CT_RAW" Source="FFAF3A03" />
+
+      </Color>
+
+      <Color Name="HyperlinkMouseOver">
+
+        <Foreground Type="CT_RAW" Source="FFAF3A03" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="InformationBadge" GUID="{63F9718C-889B-4814-A3B4-6E81D14F1156}">
+
+      <Color Name="Background">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="Text">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="TextHover">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="BackgroundFocused">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="BackgroundHover">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="BackgroundPressed">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="Promotion" GUID="{8FAFB063-4106-4756-81DC-D7769F24D056}">
+
+      <Color Name="LightboxDialogButton">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="LightboxDialogButtonFocused">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="LightboxDialogButtonPressed">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="LightboxDialogButtonHover">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="LightboxDialogCloseButtonGlyph">
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="LightboxDialogCloseButtonGlyphFocused">
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="LightboxDialogCloseButtonGlyphHover">
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="LightboxDialogButtonBorderHover">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="LightboxDialogButtonDisabled">
+
+        <Background Type="CT_RAW" Source="FF5F6A79" />
+
+        <Foreground Type="CT_RAW" Source="FFFFFFFF" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="TaskRunnerExplorerControls" GUID="{ABB9394C-8C5A-447E-B1B7-965E0B6ABBC3}">
+
+      <Color Name="Button">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="ButtonPressed">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="CheckBoxTextHover">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ComboBoxBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ButtonBorderPressed">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="CheckBoxBackgroundPressed">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="CheckBoxBorderPressed">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ComboBoxBackgroundFocused">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ComboBoxBackgroundHover">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ComboBoxBackgroundPressed">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ComboBoxGlyphBackgroundFocused">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ComboBoxGlyphBackgroundHover">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ComboBoxGlyphBackgroundPressed">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ComboBoxListItemBackgroundHover">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="TeamExplorer" GUID="{4AFF231B-F28A-44F0-A66B-1BEEB17CB920}">
+
+      <Color Name="Button">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ButtonPressed">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="CallToActionButton">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="CallToActionButtonPressed">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ButtonMouseOver">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="CallToActionButtonMouseOver">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ButtonMouseOverBorder">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="CallToActionButtonMouseOverBorder">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="TextBox">
+
+        <Background Type="CT_RAW" Source="053C3836" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="TextBoxBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ButtonDisabled">
+
+        <Background Type="CT_RAW" Source="FF5F6A79" />
+
+        <Foreground Type="CT_RAW" Source="FFFFFFFF" />
+
+      </Color>
+
+      <Color Name="CallToActionButtonDisabled">
+
+        <Background Type="CT_RAW" Source="FF5F6A79" />
+
+        <Foreground Type="CT_RAW" Source="FFFFFFFF" />
+
+      </Color>
+
+      <Color Name="ActionLinkItem">
+
+        <Foreground Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="CodeReviewDiscussionItemSelected">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="InnerTabMouseOver">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="InnerTabPressed">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="TeamExplorerHomeDefaultIconFill">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="TeamExplorerHomeWITFamilyIconFill">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="TETileIconBackgroundMouseOver">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="TETileIconBackgroundSelected">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="TETileListBackgroundMouseOver">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="TETileListBackgroundSelected">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="WelcomeExperience" GUID="{DF76799D-28DE-4975-81AF-3357270F57EB}">
+
+      <Color Name="WelcomeExperienceBackground">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="WelcomeExperienceButtonBackground">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="WelcomeExperienceButtonMousedownBackground">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="WelcomeExperienceDistinctButtonBackground">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="WelcomeExperienceDistinctButtonMousedownBackground">
+
+        <Background Type="CT_RAW" Source="80458588" />
+
+      </Color>
+
+      <Color Name="WelcomeExperienceButtonMousedownForeground">
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="WelcomeExperienceButtonMouseoverForeground">
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="WelcomeExperienceDistinctButtonForeground">
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="WelcomeExperienceDistinctButtonMousedownForeground">
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="WelcomeExperienceDistinctButtonMouseoverForeground">
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="WelcomeExperienceButtonMouseoverBackground">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="WelcomeExperienceButtonMouseoverBorder">
+
+        <Foreground Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="WelcomeExperienceDistinctButtonMousedownBorder">
+
+        <Foreground Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="WelcomeExperienceDistinctButtonMouseoverBackground">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+      <Color Name="WelcomeExperienceDistinctButtonMouseoverBorder">
+
+        <Foreground Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="ClientDiagnosticsTimeline" GUID="{694A8994-9208-45D6-BF31-C58F96236FBE}">
+
+      <Color Name="DropDownButtonHover">
+
+        <Background Type="CT_RAW" Source="60458588" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="SearchControl" GUID="{F1095FAD-881F-45F1-8580-589E10325EB8}">
+
+      <Color Name="PopupItemsListBackgroundGradientBegin">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="PopupItemsListBackgroundGradientEnd">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="FocusedBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="FocusedDropDownButtonBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="FocusedDropDownSeparator">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="MouseDownDropDownButtonBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="MouseOverBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="MouseOverDropDownButtonBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="MouseOverDropDownSeparator">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ActionButtonMouseDown">
+
+        <Background Type="CT_RAW" Source="053C3836" />
+
+      </Color>
+
+      <Color Name="ActionButtonMouseOver">
+
+        <Background Type="CT_RAW" Source="053C3836" />
+
+      </Color>
+
+      <Color Name="FocusedBackground">
+
+        <Background Type="CT_RAW" Source="053C3836" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="FocusedDropDownButton">
+
+        <Background Type="CT_RAW" Source="053C3836" />
+
+      </Color>
+
+      <Color Name="MouseDownDropDownButton">
+
+        <Background Type="CT_RAW" Source="053C3836" />
+
+      </Color>
+
+      <Color Name="MouseOverBackground">
+
+        <Background Type="CT_RAW" Source="053C3836" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="MouseOverDropDownButton">
+
+        <Background Type="CT_RAW" Source="053C3836" />
+
+      </Color>
+
+      <Color Name="PopupButtonMouseDownBackgroundGradientBegin">
+
+        <Background Type="CT_RAW" Source="053C3836" />
+
+      </Color>
+
+      <Color Name="PopupButtonMouseDownBackgroundGradientEnd">
+
+        <Background Type="CT_RAW" Source="053C3836" />
+
+      </Color>
+
+      <Color Name="PopupButtonMouseDownBackgroundGradientMiddle1">
+
+        <Background Type="CT_RAW" Source="053C3836" />
+
+      </Color>
+
+      <Color Name="PopupButtonMouseDownBackgroundGradientMiddle2">
+
+        <Background Type="CT_RAW" Source="053C3836" />
+
+      </Color>
+
+      <Color Name="SearchActiveBackground">
+
+        <Background Type="CT_RAW" Source="053C3836" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="Unfocused">
+
+        <Background Type="CT_RAW" Source="053C3836" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="UnfocusedDropDownButton">
+
+        <Background Type="CT_RAW" Source="053C3836" />
+
+      </Color>
+
+      <Color Name="ActionButtonMouseDownBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ActionButtonMouseOverBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="DropDownSeparator">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="PopupButtonMouseDownBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="UnfocusedBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="UnfocusedDropDownButtonBorder">
+
+        <Background Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="ActionButtonMouseDownGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="ActionButtonMouseOverGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="FocusedDropDownButtonGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="MouseDownDropDownButtonGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="MouseOverDropDownButtonGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="MouseOverSearchGlyph">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="MouseOverWatermarkText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="PopupButtonMouseDownText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="PopupButtonMouseOverText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="PopupCheckboxCheckmark">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="PopupCheckboxMouseDownText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="PopupCheckboxMouseOverText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="PopupCheckboxText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="PopupItemText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="PopupMouseOverItemText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="Selection">
+
+        <Background Type="CT_RAW" Source="80689D6A" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="UnfocusedWatermarkText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="PopupControlMouseDownBorder">
+
+        <Background Type="CT_RAW" Source="603C3836" />
+
+      </Color>
+
+      <Color Name="PopupControlMouseOverBackgroundGradientBegin">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="PopupControlMouseOverBackgroundGradientEnd">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="PopupControlMouseOverBackgroundGradientMiddle1">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="PopupControlMouseOverBackgroundGradientMiddle2">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="PopupControlMouseOverBorder">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="PopupControlMouseDownBackgroundGradientBegin">
+
+        <Background Type="CT_RAW" Source="33EBDBB2" />
+
+      </Color>
+
+      <Color Name="PopupControlMouseDownBackgroundGradientEnd">
+
+        <Background Type="CT_RAW" Source="33EBDBB2" />
+
+      </Color>
+
+      <Color Name="PopupControlMouseDownBackgroundGradientMiddle1">
+
+        <Background Type="CT_RAW" Source="33EBDBB2" />
+
+      </Color>
+
+      <Color Name="PopupControlMouseDownBackgroundGradientMiddle2">
+
+        <Background Type="CT_RAW" Source="33EBDBB2" />
+
+      </Color>
+
+      <Color Name="PopupSectionHeaderGradientBegin">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="PopupSectionHeaderGradientEnd">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="PopupSectionHeaderSeparator">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="PopupSectionBackgroundGradientBegin">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="PopupSectionBackgroundGradientEnd">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="Text Editor Text Manager Items" GUID="{58E96763-1D3B-4E05-B6BA-FF7115FD0B7B}">
+
+      <Color Name="Visible Whitespace">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FFE9E4C8" />
+
+      </Color>
+
+      <Color Name="Plain Text">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="Selected Text">
+
+        <Background Type="CT_RAW" Source="FF9EBD92" />
+
+      </Color>
+
+      <Color Name="Indicator Margin">
+
+        <Background Type="CT_RAW" Source="00F9F5D7" />
+
+      </Color>
+
+      <Color Name="Inactive Selected Text">
+
+        <Background Type="CT_RAW" Source="FFCBD9B4" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="WebClient Diagnostic Tools" GUID="{2AA714AE-53BE-4393-84E0-DC95B57A1891}">
+
+      <Color Name="Plain Text">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="ACDCOverview" GUID="{C8887AC6-3C60-4209-9D69-8F4C12A60044}">
+
+      <Color Name="Chevron">
+
+        <Foreground Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ContentSectionHeader">
+
+        <Foreground Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="H1">
+
+        <Foreground Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="Body">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="NumberedListItemActive">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="NumberedListItemHover">
+
+        <Background Type="CT_RAW" Source="FFF1E7C4" />
+
+      </Color>
+
+      <Color Name="ContentSectionHeaderBorder">
+
+        <Foreground Type="CT_RAW" Source="FFEBDBB2" />
+
+      </Color>
+
+      <Color Name="NumberedListItem">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="Hyperlink">
+
+        <Foreground Type="CT_RAW" Source="FF076678" />
+
+      </Color>
+
+      <Color Name="HyperlinkActive">
+
+        <Foreground Type="CT_RAW" Source="FF076678" />
+
+      </Color>
+
+      <Color Name="HyperlinkHover">
+
+        <Foreground Type="CT_RAW" Source="FF076678" />
+
+      </Color>
+
+      <Color Name="NumberedListItemActiveBorder">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="NumberedListItemHoverBorder">
+
+        <Foreground Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="Editor Tooltip" GUID="{A9A5637F-B2A8-422E-8FB5-DFB4625F0111}">
+
+      <Color Name="Plain Text">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="CodeSense" GUID="{FC88969A-CBED-4940-8F48-142A503E2381}">
+
+      <Color Name="IndicatorText">
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="IndicatorTextDisabled">
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="IndicatorTextHovered">
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="Command Window" GUID="{EE1BE240-4E81-4BEB-8EEA-54322B6B1BF5}">
+
+      <Color Name="Inactive Selected Text">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="Plain Text">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="Selected Text in High Contrast">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="Selected Text">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="Find Results" GUID="{5C48B2CB-0366-4FBF-9786-0BB37E945687}">
+
+      <Color Name="Selected Text in High Contrast">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="Selected Text">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="Current List Location">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="Immediate Window" GUID="{6BB65C5A-2F31-4BDE-9F48-8A38DC0C63E7}">
+
+      <Color Name="Selected Text in High Contrast">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="Selected Text">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="Locals" GUID="{8259ACED-490A-41B3-A0FB-64C842CCDC80}">
+
+      <Color Name="SelectedText">
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="Package Manager Console" GUID="{F9D6BCE6-C669-41DB-8EE7-DD953828685B}">
+
+      <Color Name="Plain Text">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="Selected Text in High Contrast">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="Selected Text">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="Performance Tips" GUID="{7A4C6CC9-8404-4B95-AF88-F11B657C7268}">
+
+      <Color Name="Selected Text">
+
+        <Foreground Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="Watch" GUID="{358463D0-D084-400F-997E-A34FC570BC72}">
+
+      <Color Name="SelectedText">
+
+        <Foreground Type="CT_RAW" Source="FFAF3A03" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="ProgressBar" GUID="{94ACF70F-A81D-4512-A31D-8196616751EE}">
+
+      <Color Name="Background">
+
+        <Background Type="CT_RAW" Source="FF689D6A" />
+
+      </Color>
+
+      <Color Name="IndicatorFill">
+
+        <Background Type="CT_RAW" Source="FF076678" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="DiagnosticsHub" GUID="{F8A8B2A5-DD35-43F6-A382-FD6A61325C22}">
+
+      <Color Name="HyperlinkHover">
+
+        <Background Type="CT_RAW" Source="FF458588" />
+
+      </Color>
+
+      <Color Name="Hyperlink">
+
+        <Background Type="CT_RAW" Source="FF076678" />
+
+      </Color>
+
+      <Color Name="RulerSliderActive">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="UnthemedDialog" GUID="{D1FAE935-144D-45A6-AF9A-D615E3CD7B75}">
+
+      <Color Name="HyperlinkHover">
+
+        <Foreground Type="CT_RAW" Source="FF458588" />
+
+      </Color>
+
+      <Color Name="Hyperlink">
+
+        <Foreground Type="CT_RAW" Source="FF076678" />
+
+      </Color>
+
+      <Color Name="HyperlinkPressed">
+
+        <Foreground Type="CT_RAW" Source="FF076678" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="UserInformation" GUID="{B6D9F1FC-E422-4755-A014-3FB666D831DC}">
+
+      <Color Name="ErrorHyperlink">
+
+        <Background Type="CT_RAW" Source="FF458588" />
+
+      </Color>
+
+      <Color Name="IDCardBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ErrorText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="IDCardInactiveText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="IDCardMinimalModeInactiveWindowText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="IDCardMinimalModeText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="IDCardText">
+
+        <Background Type="CT_RAW" Source="FF3C3836" />
+
+      </Color>
+
+      <Color Name="IDCardBorder">
+
+        <Background Type="CT_RAW" Source="FF888888" />
+
+      </Color>
+
+      <Color Name="IDCardSeparator">
+
+        <Background Type="CT_RAW" Source="FF888888" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="ApplicationInsights" GUID="{BADEBE03-E60E-41DE-8B51-5A379A844217}">
+
+      <Color Name="Error">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="LiveMetricsFailedRequestStroke">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="LiveMetricsRequestStroke">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="Squiggly">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="Success">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="ClientDiagnosticsTools" GUID="{9E505E47-0D0D-4681-8C9C-BAA2A07771B7}">
+
+      <Color Name="FocusDots">
+
+        <Foreground Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="GridHeaderHover">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="InactiveSelectedBackgroundColor">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="MenuFocus">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="MenuHover">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="MouseOverBackgroundColor">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="Progress">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="SelectedBackgroundColor">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="DetailsView" GUID="{A128C60E-947C-4F26-95C9-FB4B3D53547F}">
+
+      <Color Name="CommandBarHoverOverSelected">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="CommandBarMouseOverBackground">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="NavigateTo" GUID="{D58E4793-9FE6-450B-B200-B93A3C17AA12}">
+
+      <Color Name="ResultListItem">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ResultListAccentBorder">
+
+        <Background Type="CT_RAW" Source="FFF2E5BC" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="VersionControl" GUID="{6BE84F44-74E4-4E5F-AEE9-1B930F431375}">
+
+      <Color Name="AnnotateRegionSelected">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+    </Category>
+
+    <Category Name="WorkItemEditor" GUID="{2138D120-456D-425E-80B5-88D2401FCA23}">
+
+      <Color Name="ActiveControl">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ActiveControlBorder">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="ButtonSelectedOverride">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="DropDownHover">
+
+        <Foreground Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="DropDownInactive">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="DropDownPressed">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="GridActiveCell">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="GridActiveColumnHeader">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="GridActiveRowHeader">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="GridColumnHeaderHover">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="GridColumnHeaderPressed">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="HtmlControlHyperlink">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="TabHeaderHover">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="TagActive">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="TagActiveGlyphHover">
+
+        <Foreground Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="TagActiveGlyphPressed">
+
+        <Foreground Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="TagHover">
+
+        <Background Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="TagHoverGlyphHover">
+
+        <Foreground Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+      <Color Name="TagHoverGlyphPressed">
+
+        <Foreground Type="CT_RAW" Source="FFF9F5D7" />
+
+      </Color>
+
+    </Category>
+
+  </Theme>
+
+</Themes>
+

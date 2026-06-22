@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <PackageManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011" xmlns:d="http://schemas.microsoft.com/developer/vsx-schema-design/2011">
     <Metadata>
-        <Identity Id="gruvboxvs.98f06861-e611-4d68-b111-3df2737e2481" Version="1.0" Language="en-US" Publisher="Jeff Kelly" />
+        <Identity Id="gruvboxvs.98f06861-e611-4d68-b111-3df2737e2481" Version="1.1.0" Language="en-US" Publisher="Jeff Kelly" />
         <DisplayName>gruvboxvs</DisplayName>
         <Description xml:space="preserve">A port of jdinhlife's VS Code Gruvbox Theme extension to Visual Studio.		</Description>
         <MoreInfo>https://github.com/jekelly/gruvboxvs</MoreInfo>
@@ -23,11 +23,5 @@
     </Prerequisites>
     <Assets>
         <Asset Type="Microsoft.VisualStudio.VsPackage" d:Source="Project" d:ProjectName="%CurrentProject%" Path="|%CurrentProject%;PkgdefProjectOutputGroup|" />
-        <Asset Type="Microsoft.VisualStudio.VsPackage" d:Source="File" Path="gruvbox-hard-dark.pkgdef" />
-        <Asset Type="Microsoft.VisualStudio.VsPackage" d:Source="File" Path="gruvbox-hard-light.pkgdef" />
-        <Asset Type="Microsoft.VisualStudio.VsPackage" d:Source="File" Path="gruvbox-med-dark.pkgdef" />
-        <Asset Type="Microsoft.VisualStudio.VsPackage" d:Source="File" Path="gruvbox-med-light.pkgdef" />
-        <Asset Type="Microsoft.VisualStudio.VsPackage" d:Source="File" Path="gruvbox-soft-dark.pkgdef" />
-        <Asset Type="Microsoft.VisualStudio.VsPackage" d:Source="File" Path="gruvbox-soft-light.pkgdef" />
     </Assets>
 </PackageManifest>

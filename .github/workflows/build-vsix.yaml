@@ -1,0 +1,49 @@
+name: Build VSIX
+
+on:
+  push:
+    branches: [ feat/resharper-cpp-colors ]
+  workflow_dispatch:
+
+permissions:
+  contents: write   # needed to publish/update the release
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: nuget/setup-nuget@v2
+
+      - uses: microsoft/setup-msbuild@v2
+
+      - name: Patch pre-release version
+        shell: pwsh
+        run: |
+          $manifest = 'gruvboxvs/source.extension.vsixmanifest'
+          $content = Get-Content $manifest -Raw
+          $content = $content -replace '(?<=<Identity\b[^>]*\bVersion=")(\d+\.\d+\.\d+)(?=")', "`$1.${{ github.run_number }}"
+          Set-Content $manifest $content -Encoding UTF8
+          Write-Host "Patched version: $(([xml]$content).PackageManifest.Metadata.Identity.Version)"
+
+      - name: Restore NuGet packages
+        run: msbuild gruvboxvs.sln /t:Restore /p:Configuration=Release
+
+      - name: Build
+        run: msbuild gruvboxvs/gruvboxvs.csproj /p:Configuration=Release /p:DeployExtension=false
+
+      - name: Publish installable VSIX to a rolling release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: vsix-latest
+          name: Latest VSIX build
+          prerelease: true
+          files: gruvboxvs/bin/Release/gruvboxvs.vsix
+          body: |
+            Auto-built installable VSIX from `${{ github.ref_name }}` (commit `${{ github.sha }}`).
+
+            Download `gruvboxvs.vsix` below, close Visual Studio, and double-click to install.
+
+            **What's new in this build:** ReSharper C++ semantic color support (42 classifications).
+            Keywords/preprocessor use orange instead of red, which is reserved for errors.
